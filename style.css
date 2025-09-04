@@ -1,0 +1,87 @@
+body{
+    margin: 0;
+    height: 1200px;
+}
+
+#menu{
+    margin: 0 40px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.correio{
+    display: flex;
+    justify-content: space-between;
+}
+
+.text{
+    display: flex;
+    flex-direction: column;
+    margin-right: 50px;
+    width: 500px;
+}
+
+
+.email{
+    display: flex;
+    border-bottom: solid black 1px;
+}
+
+.sociais{
+    display: flex;
+    justify-content: space-between;
+}
+
+.container{
+    display: flex;
+    justify-self: center;
+    width: 1410px;
+}
+
+.container div{
+    margin: 20px;
+}
+
+.container h1{
+    color: red;
+}
+
+.noticia{
+    display: flex;
+    flex-direction: row;
+}
+
+.preto{
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(53, 53, 53);
+    height: 400px;
+}
+
+.preto iframe{
+    margin-right: 80px;
+    margin-top: 50px;
+}
+
+.preto p{
+    margin-left: 60px;
+    margin-top: 20px;
+    color: white;
+}
+
+.footer{
+    background-color: gray;
+    margin-top: 100px;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer-content{
+    display: flex;
+}
+
+.footer-content div p{
+    margin: 20px 0;
+}
